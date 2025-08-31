@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+function fetchData() {\n    // This is the legacy data fetching method\n    return "Fetching old data from cache...";\n}
+=======
+async function fetchData() {\n    const data = await fetch("/api/v2/data");\n    return data.json();\n}
+>>>>>>> refactor-feature

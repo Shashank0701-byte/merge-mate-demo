@@ -1,1 +1,7 @@
-def connect_to_db():\n    # TODO: Add connection pooling\n    print("Connecting to PostgreSQL with new credentials...")
+def connect_to_db():
+    #<<<<<<< ours
+    # TODO: Add connection pooling
+    #=======
+    #>>>>>>> theirs
+    print("Connecting to PostgreSQL with new credentials...")  #Original functionality
+    print("Connecting to the new MongoDB database...") # Added functionality.  Potential conflict: Uses different database systems.
